@@ -1,4 +1,4 @@
-# scikit-learn models portfolio
+# scikit-learn models
 
 This repo collects small, focused examples of classic ML with scikit-learn: classification, regression, and clustering. Each folder is a self-contained script or mini-app with minimal setup.
 
@@ -23,13 +23,15 @@ Then open any folder below and follow its README for run steps.
 
 ## What’s inside
 
-- banking example — Bank marketing classification with multiple models and pipelines.
-- K-Means-Clustering — K-Means on Breast Cancer and Palmer Penguins datasets.
-- KNN — K-Nearest Neighbors on the Wine dataset.
-- Naive-Bayes — Multinomial NB on 20 Newsgroups (TF–IDF).
-- Random-Forest — Titanic survival prediction with a Random Forest.
-- Regression/ufos — Train a simple logistic regression and a tiny Flask web app.
-- SVM/cuisinerecommender — Linear SVM trained on cuisines, exports ONNX.
+| Project | Task | Model |
+|---|---|---|
+| [Bank marketing](banking%20example/) | Predict who opens a deposit | Several classifiers, compared in pipelines |
+| [K-means clustering](K-Means-Clustering/) | Group breast cancer samples and Palmer penguins | K-means |
+| [KNN](KNN/) | Classify wines | K-nearest neighbours |
+| [Naive Bayes](Naive-Bayes/) | Sort 20 Newsgroups posts by topic | Multinomial NB on TF–IDF |
+| [Random forest](Random-Forest/) | Predict Titanic survival | Random forest |
+| [UFO sightings](Regression/ufos/) | Predict a sighting's country in a small web app | Logistic regression, Flask |
+| [Cuisine recommender](SVM/cuisinerecommender/) | Guess a cuisine from its ingredients, in the browser | Linear SVM, exported to ONNX |
 
 See each folder’s README for: dataset, how to run, and outputs/screens.
 
